@@ -1,0 +1,1 @@
+if(location.pathname.endsWith('/') && !location.hash)location.replace('./report.html?theme=toybox');
